@@ -1,0 +1,17 @@
+
+# Vivado generated folders
+*.cache/
+*.hw/
+*.sim/
+*.runs/
+*.gen/
+*.ip_user_files/
+.Xil/
+
+# Simulation and log files
+*.jou
+*.log
+*.str
+*.wdb
+*.vcd
+*.fsdb
